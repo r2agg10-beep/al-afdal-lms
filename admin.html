@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>لوحة التحكم — الأفضل أكاديمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 4L3 10.5L16 17L29 10.5L16 4Z" fill="currentColor"/><path d="M7.5 14V21.5C7.5 23.5 11.3 26.5 16 26.5C20.7 26.5 24.5 23.5 24.5 21.5V14L16 18.4L7.5 14Z" fill="currentColor" opacity="0.88"/></svg>
+        </div>
+        <div>
+          <span class="brand-title">لوحة تحكم الأفضل أكاديمي</span>
+          <span class="brand-sub">إدارة المواد، فيديوهات اليوتيوب، الامتحانات، الملازم، وأكواد التفعيل</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a href="./index.html" class="btn btn-secondary btn-sm">فتح منصة الطلبة</a>
+        <button type="button" class="btn btn-secondary btn-sm" id="exportDbBtn">تصدير seed.json</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-area">
+    <div class="admin-grid">
+      <!-- Add YouTube Lesson -->
+      <section class="panel-card">
+        <h3>إضافة محاضرة يوتيوب</h3>
+        <form class="form-stack" id="addLessonForm">
+          <div class="field"><label>المادة</label><select id="lesSubject" required></select></div>
+          <div class="field"><label>عنوان المحاضرة</label><input id="lesTitle" required placeholder="مثال: المحاضرة 3 — الضرائب" /></div>
+          <div class="field"><label>اسم الدكتور</label><input id="lesDoctor" placeholder="مثال: د. جمعة رجب" /></div>
+          <div class="field"><label>رابط أو ID فيديو اليوتيوب</label><input id="lesYt" dir="ltr" required placeholder="https://youtu.be/..." /></div>
+          <div class="field"><label>المدة (اختياري)</label><input id="lesDur" dir="ltr" placeholder="45:00" /></div>
+          <label style="display:flex;align-items:center;gap:0.45rem;font-size:0.86rem;"><input type="checkbox" id="lesFree" style="width:auto;height:auto;" /> محاضرة مجانية (تجريبية)</label>
+          <button type="submit" class="btn btn-primary btn-sm">إضافة المحاضرة</button>
+        </form>
+      </section>
+
+      <!-- Add Handout -->
+      <section class="panel-card">
+        <h3>إضافة ملزمة / ملف PDF</h3>
+        <form class="form-stack" id="addHandoutForm">
+          <div class="field"><label>المادة</label><select id="hndSubject" required></select></div>
+          <div class="field"><label>عنوان الملزمة</label><input id="hndTitle" required placeholder="مثال: ملزمة مراجعة الفصل الثالث" /></div>
+          <div class="field"><label>رابط الملف (Google Drive أو PDF)</label><input id="hndUrl" dir="ltr" required placeholder="https://drive.google.com/..." /></div>
+          <div class="field"><label>الحجم</label><input id="hndSize" dir="ltr" placeholder="4.5 MB" /></div>
+          <label style="display:flex;align-items:center;gap:0.45rem;font-size:0.86rem;"><input type="checkbox" id="hndFree" style="width:auto;height:auto;" /> ملزمة مجانية</label>
+          <button type="submit" class="btn btn-primary btn-sm">إضافة الملزمة</button>
+        </form>
+      </section>
+
+      <!-- Generate Activation Code -->
+      <section class="panel-card">
+        <h3>إنشاء كود تفعيل اشتراك</h3>
+        <form class="form-stack" id="addCodeForm">
+          <div class="field"><label>نطاق التفعيل</label><select id="codeScope" required></select></div>
+          <div class="field"><label>الكود (اتركه فاضي للتوليد التلقائي)</label><input id="codeValue" dir="ltr" placeholder="AFDAL-2026-XYZ" /></div>
+          <button type="submit" class="btn btn-primary btn-sm">إنشاء الكود</button>
+        </form>
+        <div id="codesList" style="margin-top:0.85rem;display:flex;flex-direction:column;gap:0.4rem;"></div>
+      </section>
+
+      <!-- Add Subject -->
+      <section class="panel-card">
+        <h3>إضافة مادة ودكتور جديد</h3>
+        <form class="form-stack" id="addSubjectForm">
+          <div class="field"><label>اسم المادة</label><input id="subName" required placeholder="مثال: محاسبة تكاليف" /></div>
+          <div class="field"><label>اسم الدكتور</label><input id="subDoctor" required placeholder="مثال: د. محمد علي" /></div>
+          <div class="field"><label>السعر</label><input id="subPrice" placeholder="150 ج.م" /></div>
+          <button type="submit" class="btn btn-primary btn-sm">إضافة المادة</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="panel-card" style="margin-top:1.15rem;">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
+        <h3 style="margin:0;">إحصائيات سريعة وملحوظة قاعدة البيانات</h3>
+        <button type="button" class="btn btn-danger btn-sm" id="resetSeedBtn">إعادة تعيين للبيانات الافتراضية</button>
+      </div>
+      <p id="adminStatsLine" style="margin:0.55rem 0 0;font-size:0.88rem;color:var(--ink-2);"></p>
+      <p style="margin:0.45rem 0 0;font-size:0.82rem;color:var(--muted);">ملاحظة: النسخة الحالية شغالة بحفظ محلي سريع للتجربة الفورية على المتصفح، ومُصممة بطبقة <code>js/store.js</code> جاهزة للربط بـ <strong>Firebase Auth + Firestore</strong> (نفس حساب مشروع السنتر) أو <strong>Supabase</strong> عشان الحسابات والأكواد والتعليقات تشتغل لايف بين كل موبايلات الطلبة.</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="./js/store.js?v=1"></script>
+  <script src="./js/admin.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سنتر الأفضل أكاديمي — المنصة التعليمية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=1" />
+</head>
+<body>
+  <!-- Mandatory Auth Gate -->
+  <section class="auth-gate" id="authGate">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L3 10.5L16 17L29 10.5L16 4Z" fill="currentColor"/>
+            <path d="M7.5 14V21.5C7.5 23.5 11.3 26.5 16 26.5C20.7 26.5 24.5 23.5 24.5 21.5V14L16 18.4L7.5 14Z" fill="currentColor" opacity="0.88"/>
+          </svg>
+        </div>
+        <h1>الأفضل أكاديمي</h1>
+        <p>سجّل دخولك عشان تفتح المحاضرات والامتحانات والملازم</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab active" data-auth-tab="login">تسجيل الدخول</button>
+        <button type="button" class="auth-tab" data-auth-tab="register">إنشاء حساب جديد</button>
+      </div>
+
+      <div class="auth-error" id="authError" hidden></div>
+
+      <!-- Login Form -->
+      <form class="form-stack" id="loginForm">
+        <div class="field">
+          <label for="loginIdentifier">رقم الموبايل أو الإيميل</label>
+          <input id="loginIdentifier" type="text" placeholder="010xxxxxxxx" required autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="loginPassword">كلمة المرور</label>
+          <input id="loginPassword" type="password" placeholder="••••••" required autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">دخول للمنصة</button>
+      </form>
+
+      <!-- Register Form -->
+      <form class="form-stack" id="registerForm" hidden>
+        <div class="field">
+          <label for="regName">الاسم الثلاثي</label>
+          <input id="regName" type="text" placeholder="مثال: أحمد محمد علي" required />
+        </div>
+        <div class="field">
+          <label for="regPhone">رقم الموبايل</label>
+          <input id="regPhone" type="tel" dir="ltr" placeholder="010xxxxxxxx" required />
+        </div>
+        <div class="field">
+          <label for="regEmail">الإيميل (اختياري)</label>
+          <input id="regEmail" type="email" dir="ltr" placeholder="name@example.com" />
+        </div>
+        <div class="field">
+          <label for="regPassword">كلمة المرور (6 أحرف/أرقام على الأقل)</label>
+          <input id="regPassword" type="password" placeholder="••••••" required minlength="6" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">إنشاء حساب والدخول</button>
+      </form>
+
+      <p class="auth-note">حسابك بيفضل مسجّل تلقائي على موبايلك — مش هتحتاج تسجل كل مرة.</p>
+    </div>
+  </section>
+
+  <!-- Main Authenticated Platform -->
+  <div id="appShell" hidden>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand" id="brandHomeBtn">
+          <div class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M16 4L3 10.5L16 17L29 10.5L16 4Z" fill="currentColor"/>
+              <path d="M7.5 14V21.5C7.5 23.5 11.3 26.5 16 26.5C20.7 26.5 24.5 23.5 24.5 21.5V14L16 18.4L7.5 14Z" fill="currentColor" opacity="0.88"/>
+            </svg>
+          </div>
+          <div>
+            <span class="brand-title">الأفضل أكاديمي</span>
+            <span class="brand-sub">سنتر الأفضل التعليمي</span>
+          </div>
+        </div>
+
+        <div class="top-actions">
+          <span class="user-pill" id="headerUserName">طالب</span>
+          <button type="button" class="btn btn-primary btn-sm" id="openRedeemBtn">تفعيل كود اشتراك</button>
+          <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="تبديل المظهر">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path></svg>
+          </button>
+          <button type="button" class="btn btn-secondary btn-sm" id="logoutBtn">خروج</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="section-nav" aria-label="أقسام المنصة">
+      <div class="container section-nav-inner">
+        <button type="button" class="nav-tab active" data-section="subjects">المواد والمحاضرات</button>
+        <button type="button" class="nav-tab" data-section="exams">الامتحانات الإلكترونية</button>
+        <button type="button" class="nav-tab" data-section="handouts">الملازم والملفات</button>
+        <button type="button" class="nav-tab" data-section="discussions">الأسئلة والتعليقات</button>
+      </div>
+    </nav>
+
+    <main class="container main-area" id="mainView"></main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>سنتر الأفضل أكاديمي © 2026</span>
+        <span>فيديوهات • امتحانات إلكترونية • ملازم • تعليقات وأسئلة</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Redeem Subscription Code Modal -->
+  <div class="modal-backdrop" id="redeemModal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>تفعيل اشتراك المادة</h3>
+        <button type="button" class="close-btn" id="closeRedeemBtn">×</button>
+      </div>
+      <p style="margin:0 0 0.85rem;font-size:0.86rem;color:var(--ink-2);">أدخل كود التفعيل اللي خدته من سنتر الأفضل لفتح الفيديوهات والملازم والامتحانات المقفولة فورًا.</p>
+      <form class="form-stack" id="redeemForm">
+        <div class="field">
+          <label for="redeemCodeInput">كود التفعيل</label>
+          <input id="redeemCodeInput" type="text" dir="ltr" placeholder="AFDAL-ALL-2026" required />
+        </div>
+        <button type="submit" class="btn btn-primary">تفعيل الآن</button>
+      </form>
+      <div style="margin-top:0.9rem;padding-top:0.8rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;font-size:0.82rem;color:var(--muted);">
+        <span>لسه معندكش كود؟</span>
+        <a id="whatsappSubLink" href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">تواصل واتساب للاشتراك</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="./js/store.js?v=1"></script>
+  <script src="./js/player.js?v=1"></script>
+  <script src="./js/app.js?v=1"></script>
+</body>
+</html>

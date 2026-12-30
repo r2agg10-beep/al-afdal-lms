@@ -1,0 +1,258 @@
+{
+  "brand": {
+    "name": "الأفضل أكاديمي",
+    "subtitle": "منصة سنتر الأفضل التعليمية — محاضرات، امتحانات إلكترونية، وملازم منظمة",
+    "whatsapp": "201000000000"
+  },
+  "subjects": [
+    {
+      "id": "gov-acc",
+      "name": "المحاسبة الحكومية",
+      "doctor": "د. أحمد عبد الله",
+      "color": "#0284c7",
+      "dark": "#0369a1",
+      "description": "النظام المحاسبي الحكومي، الموازنة العامة للدولة، والقيود الحكومية.",
+      "priceLabel": "150 ج.م"
+    },
+    {
+      "id": "stats",
+      "name": "الإحصاء",
+      "doctor": "د. محمد حسن",
+      "color": "#0ea5e9",
+      "dark": "#0284c7",
+      "description": "الاحتمالات، التوزيعات الاحتمالية، الارتباط والانحدار، وتطبيقات عملية.",
+      "priceLabel": "150 ج.م"
+    },
+    {
+      "id": "social-ins",
+      "name": "التأمينات الاجتماعية",
+      "doctor": "د. خالد محمود",
+      "color": "#06b6d4",
+      "dark": "#0891b2",
+      "description": "قانون التأمينات والمعاشات، حساب الاشتراكات، وتعويضات الإصابة.",
+      "priceLabel": "120 ج.م"
+    },
+    {
+      "id": "public-fin",
+      "name": "المالية العامة",
+      "doctor": "د. جمعة رجب",
+      "color": "#2563eb",
+      "dark": "#1d4ed8",
+      "description": "النفقات العامة، الإيرادات العامة، الضرائب، والموازنة العامة.",
+      "priceLabel": "150 ج.م"
+    },
+    {
+      "id": "entrepreneurship",
+      "name": "ريادة الأعمال",
+      "doctor": "د. هالة سامي",
+      "color": "#38bdf8",
+      "dark": "#0284c7",
+      "description": "تأسيس المشروعات الصغيرة، خطة العمل، دراسة الجدوى، والابتكار.",
+      "priceLabel": "120 ج.م"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "les-gov-1",
+      "subjectId": "gov-acc",
+      "title": "المحاضرة 1: مقدمة في المحاسبة الحكومية والموازنة (تجريبية مجانية)",
+      "doctor": "د. أحمد عبد الله",
+      "youtubeId": "M7lc1UVf-VE",
+      "duration": "42:15",
+      "isFree": true,
+      "order": 1
+    },
+    {
+      "id": "les-gov-2",
+      "subjectId": "gov-acc",
+      "title": "المحاضرة 2: الحسابات الوسيطة والقيود اليومية",
+      "doctor": "د. أحمد عبد الله",
+      "youtubeId": "ysz5S6PUM-U",
+      "duration": "51:30",
+      "isFree": false,
+      "order": 2
+    },
+    {
+      "id": "les-stats-1",
+      "subjectId": "stats",
+      "title": "المحاضرة 1: أساسيات الاحتمالات (تجريبية مجانية)",
+      "doctor": "د. محمد حسن",
+      "youtubeId": "M7lc1UVf-VE",
+      "duration": "38:20",
+      "isFree": true,
+      "order": 1
+    },
+    {
+      "id": "les-stats-2",
+      "subjectId": "stats",
+      "title": "المحاضرة 2: معامل الارتباط والانحدار الخطي",
+      "doctor": "د. محمد حسن",
+      "youtubeId": "ysz5S6PUM-U",
+      "duration": "49:10",
+      "isFree": false,
+      "order": 2
+    },
+    {
+      "id": "les-ins-1",
+      "subjectId": "social-ins",
+      "title": "المحاضرة 1: نطاق تطبيق قانون التأمينات الاجتماعية",
+      "doctor": "د. خالد محمود",
+      "youtubeId": "M7lc1UVf-VE",
+      "duration": "36:40",
+      "isFree": true,
+      "order": 1
+    },
+    {
+      "id": "les-pf-1",
+      "subjectId": "public-fin",
+      "title": "المحاضرة 1: النفقات العامة وتطور دور الدولة",
+      "doctor": "د. جمعة رجب",
+      "youtubeId": "M7lc1UVf-VE",
+      "duration": "44:05",
+      "isFree": true,
+      "order": 1
+    },
+    {
+      "id": "les-pf-2",
+      "subjectId": "public-fin",
+      "title": "المحاضرة 2: الضرائب المباشرة وغير المباشرة",
+      "doctor": "د. جمعة رجب",
+      "youtubeId": "ysz5S6PUM-U",
+      "duration": "53:00",
+      "isFree": false,
+      "order": 2
+    },
+    {
+      "id": "les-ent-1",
+      "subjectId": "entrepreneurship",
+      "title": "المحاضرة 1: مفهوم ريادة الأعمال وسمات رائد الأعمال",
+      "doctor": "د. هالة سامي",
+      "youtubeId": "M7lc1UVf-VE",
+      "duration": "35:50",
+      "isFree": true,
+      "order": 1
+    }
+  ],
+  "handouts": [
+    {
+      "id": "hnd-gov-1",
+      "subjectId": "gov-acc",
+      "title": "ملزمة المحاسبة الحكومية — الفصل الأول والثاني",
+      "size": "4.2 MB",
+      "url": "https://drive.google.com",
+      "isFree": true
+    },
+    {
+      "id": "hnd-stats-1",
+      "subjectId": "stats",
+      "title": "ملزمة قوانين الإحصاء ومسائل محلولة",
+      "size": "6.1 MB",
+      "url": "https://drive.google.com",
+      "isFree": false
+    },
+    {
+      "id": "hnd-pf-1",
+      "subjectId": "public-fin",
+      "title": "مقرر المالية العامة للفاينال — د. جمعة رجب",
+      "size": "36.3 MB",
+      "url": "https://drive.google.com/file/d/1xtXUbisrvQDG7FRR9z8EYku_lUJRq_8O/view",
+      "isFree": false
+    },
+    {
+      "id": "hnd-ent-1",
+      "subjectId": "entrepreneurship",
+      "title": "مقرر ريادة الأعمال للفاينال — د. هالة",
+      "size": "59 MB",
+      "url": "https://drive.google.com/file/d/10ccDAoF-UwCDPGV-G5JX-pi4fMQm1Y-3/view",
+      "isFree": false
+    }
+  ],
+  "exams": [
+    {
+      "id": "exm-gov-1",
+      "subjectId": "gov-acc",
+      "title": "اختبار قصير: أساسيات المحاسبة الحكومية",
+      "durationMin": 10,
+      "isFree": true,
+      "questions": [
+        {
+          "q": "تهدف المحاسبة الحكومية بصفة أساسية إلى:",
+          "options": [
+            "تحقيق أقصى ربح ممكن",
+            "الرقابة على تنفيذ الموازنة العامة للدولة",
+            "حساب تكلفة الوحدة المنتجة",
+            "توزيع الأرباح على المساهمين"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "الأساس المحاسبي السائد تقليديًا في المحاسبة الحكومية المصرية هو:",
+          "options": [
+            "أساس الاستحقاق الكامل",
+            "الأساس النقدي",
+            "أساس التكلفة التاريخية فقط",
+            "أساس الإنتاج"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "تُعد السنة المالية للموازنة العامة في مصر:",
+          "options": [
+            "من 1 يناير إلى 31 ديسمبر",
+            "من 1 يوليو إلى 30 يونيو",
+            "من 1 أبريل إلى 31 مارس",
+            "من 1 أكتوبر إلى 30 سبتمبر"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "exm-pf-1",
+      "subjectId": "public-fin",
+      "title": "اختبار سريع: المالية العامة والإيرادات",
+      "durationMin": 10,
+      "isFree": true,
+      "questions": [
+        {
+          "q": "من أمثلة الإيرادات السيادية للدولة:",
+          "options": [
+            "القروض العامة",
+            "الضرائب",
+            "إيرادات المشروعات التجارية",
+            "التبرعات الخاصة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "تتميز النفقة العامة بأنها:",
+          "options": [
+            "مبلغ نقدي تنفقه جهة عامة لتحقيق نفع عام",
+            "مبلغ عيني يدفعه القطاع الخاص",
+            "ادخار سنوي للأفراد",
+            "رسم استيراد فقط"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "codes": [
+    { "code": "AFDAL-ALL-2026", "scope": "ALL", "label": "باقة الترم الكاملة (كل المواد)", "used": false },
+    { "code": "AFDAL-GOV-2026", "scope": "gov-acc", "label": "المحاسبة الحكومية", "used": false },
+    { "code": "AFDAL-STA-2026", "scope": "stats", "label": "الإحصاء", "used": false },
+    { "code": "AFDAL-INS-2026", "scope": "social-ins", "label": "التأمينات الاجتماعية", "used": false },
+    { "code": "AFDAL-FIN-2026", "scope": "public-fin", "label": "المالية العامة", "used": false },
+    { "code": "AFDAL-ENT-2026", "scope": "entrepreneurship", "label": "ريادة الأعمال", "used": false }
+  ],
+  "comments": [
+    {
+      "id": "cmt-1",
+      "lessonId": "les-gov-1",
+      "author": "فريق الأفضل أكاديمي",
+      "isStaff": true,
+      "text": "أهلاً بكم يا شباب! لو عندك أي سؤال في المحاضرة اكتبه هنا وهيرد عليك المساعد أو الدكتور.",
+      "createdAt": "2026-12-30T10:00:00Z"
+    }
+  ]
+}
