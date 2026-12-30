@@ -1,34 +1,61 @@
 {
   "brand": {
     "name": "الأفضل أكاديمي",
-    "subtitle": "منصة سنتر الأفضل التعليمية — محاضرات، امتحانات إلكترونية، وملازم منظمة",
+    "subtitle": "منصة سنتر الأفضل التعليمية — محاضرات د. بسمة سمير وهيئة التدريس",
     "whatsapp": "201000000000"
   },
   "subjects": [
     {
-      "id": "gov-acc",
-      "name": "المحاسبة الحكومية",
-      "doctor": "د. أحمد عبد الله",
-      "color": "#0284c7",
-      "dark": "#0369a1",
-      "description": "النظام المحاسبي الحكومي، الموازنة العامة للدولة، والقيود الحكومية.",
+      "id": "stats",
+      "name": "الإحصاء",
+      "doctor": "د. بسمة سمير",
+      "color": "#0ea5e9",
+      "dark": "#0284c7",
+      "description": "الفرقة الثالثة — الاحتمالات، التوزيعات، الارتباط والانحدار.",
       "priceLabel": "150 ج.م"
     },
     {
-      "id": "stats",
-      "name": "الإحصاء",
-      "doctor": "د. محمد حسن",
-      "color": "#0ea5e9",
+      "id": "financial-analysis",
+      "name": "التحليل المالي",
+      "doctor": "د. بسمة سمير",
+      "color": "#0284c7",
+      "dark": "#0369a1",
+      "description": "قسم محاسبة — الترم السادس — تحليل القوائم والنسب المالية.",
+      "priceLabel": "150 ج.م"
+    },
+    {
+      "id": "tax-acc",
+      "name": "المحاسبة الضريبية",
+      "doctor": "د. بسمة سمير",
+      "color": "#2563eb",
+      "dark": "#1d4ed8",
+      "description": "قسم محاسبة — الترم السابع — ضريبة الدخل والوعاء الضريبي.",
+      "priceLabel": "150 ج.م"
+    },
+    {
+      "id": "fin-acc-1",
+      "name": "المحاسبة المالية",
+      "doctor": "د. بسمة سمير",
+      "color": "#06b6d4",
+      "dark": "#0891b2",
+      "description": "الفرقة الأولى — أساسيات المحاسبة المالية والقيود والقوائم.",
+      "priceLabel": "150 ج.م"
+    },
+    {
+      "id": "gov-acc",
+      "name": "المحاسبة الحكومية",
+      "doctor": "د. بسمة سمير",
+      "color": "#38bdf8",
       "dark": "#0284c7",
-      "description": "الاحتمالات، التوزيعات الاحتمالية، الارتباط والانحدار، وتطبيقات عملية.",
+      "description": "النظام المحاسبي الحكومي، الموازنة العامة للدولة، والقيود الحكومية.",
       "priceLabel": "150 ج.م"
     },
     {
       "id": "social-ins",
       "name": "التأمينات الاجتماعية",
-      "doctor": "د. خالد محمود",
-      "color": "#06b6d4",
-      "dark": "#0891b2",
+      "doctor": "هيئة التدريس",
+      "color": "#0ea5e9",
+      "dark": "#0369a1",
       "description": "قانون التأمينات والمعاشات، حساب الاشتراكات، وتعويضات الإصابة.",
       "priceLabel": "120 ج.م"
     },
@@ -36,99 +63,59 @@
       "id": "public-fin",
       "name": "المالية العامة",
       "doctor": "د. جمعة رجب",
-      "color": "#2563eb",
-      "dark": "#1d4ed8",
+      "color": "#1d4ed8",
+      "dark": "#1e40af",
       "description": "النفقات العامة، الإيرادات العامة، الضرائب، والموازنة العامة.",
       "priceLabel": "150 ج.م"
     },
     {
       "id": "entrepreneurship",
       "name": "ريادة الأعمال",
-      "doctor": "د. هالة سامي",
-      "color": "#38bdf8",
-      "dark": "#0284c7",
+      "doctor": "د. هالة",
+      "color": "#0284c7",
+      "dark": "#075985",
       "description": "تأسيس المشروعات الصغيرة، خطة العمل، دراسة الجدوى، والابتكار.",
       "priceLabel": "120 ج.م"
     }
   ],
   "lessons": [
     {
-      "id": "les-gov-1",
-      "subjectId": "gov-acc",
-      "title": "المحاضرة 1: مقدمة في المحاسبة الحكومية والموازنة (تجريبية مجانية)",
-      "doctor": "د. أحمد عبد الله",
-      "youtubeId": "M7lc1UVf-VE",
-      "duration": "42:15",
-      "isFree": true,
-      "order": 1
-    },
-    {
-      "id": "les-gov-2",
-      "subjectId": "gov-acc",
-      "title": "المحاضرة 2: الحسابات الوسيطة والقيود اليومية",
-      "doctor": "د. أحمد عبد الله",
-      "youtubeId": "ysz5S6PUM-U",
-      "duration": "51:30",
-      "isFree": false,
-      "order": 2
-    },
-    {
-      "id": "les-stats-1",
+      "id": "les-stats-real-1",
       "subjectId": "stats",
-      "title": "المحاضرة 1: أساسيات الاحتمالات (تجريبية مجانية)",
-      "doctor": "د. محمد حسن",
-      "youtubeId": "M7lc1UVf-VE",
-      "duration": "38:20",
+      "title": "إحصاء الفرقة الثالثة — المحاضرة الأولى (تجريبية مجانية)",
+      "doctor": "د. بسمة سمير",
+      "youtubeId": "-lEvROKdSH0",
+      "duration": "يوتيوب",
       "isFree": true,
       "order": 1
     },
     {
-      "id": "les-stats-2",
-      "subjectId": "stats",
-      "title": "المحاضرة 2: معامل الارتباط والانحدار الخطي",
-      "doctor": "د. محمد حسن",
-      "youtubeId": "ysz5S6PUM-U",
-      "duration": "49:10",
-      "isFree": false,
-      "order": 2
-    },
-    {
-      "id": "les-ins-1",
-      "subjectId": "social-ins",
-      "title": "المحاضرة 1: نطاق تطبيق قانون التأمينات الاجتماعية",
-      "doctor": "د. خالد محمود",
-      "youtubeId": "M7lc1UVf-VE",
-      "duration": "36:40",
+      "id": "les-fa-real-1",
+      "subjectId": "financial-analysis",
+      "title": "تحليل مالي — قسم محاسبة الترم السادس (تجريبية مجانية)",
+      "doctor": "د. بسمة سمير",
+      "youtubeId": "i-X7XycdEDE",
+      "duration": "يوتيوب",
       "isFree": true,
       "order": 1
     },
     {
-      "id": "les-pf-1",
-      "subjectId": "public-fin",
-      "title": "المحاضرة 1: النفقات العامة وتطور دور الدولة",
-      "doctor": "د. جمعة رجب",
-      "youtubeId": "M7lc1UVf-VE",
-      "duration": "44:05",
+      "id": "les-tax-real-1",
+      "subjectId": "tax-acc",
+      "title": "محاسبة ضريبية — الترم السابع محاسبة (تجريبية مجانية)",
+      "doctor": "د. بسمة سمير",
+      "youtubeId": "M8VAhg735F4",
+      "duration": "يوتيوب",
       "isFree": true,
       "order": 1
     },
     {
-      "id": "les-pf-2",
-      "subjectId": "public-fin",
-      "title": "المحاضرة 2: الضرائب المباشرة وغير المباشرة",
-      "doctor": "د. جمعة رجب",
-      "youtubeId": "ysz5S6PUM-U",
-      "duration": "53:00",
-      "isFree": false,
-      "order": 2
-    },
-    {
-      "id": "les-ent-1",
-      "subjectId": "entrepreneurship",
-      "title": "المحاضرة 1: مفهوم ريادة الأعمال وسمات رائد الأعمال",
-      "doctor": "د. هالة سامي",
-      "youtubeId": "M7lc1UVf-VE",
-      "duration": "35:50",
+      "id": "les-facc-real-1",
+      "subjectId": "fin-acc-1",
+      "title": "المحاضرة الأولى — محاسبة مالية الفرقة الأولى (تجريبية مجانية)",
+      "doctor": "د. بسمة سمير",
+      "youtubeId": "e_BFSmbdYJo",
+      "duration": "يوتيوب",
       "isFree": true,
       "order": 1
     }
@@ -141,14 +128,6 @@
       "size": "4.2 MB",
       "url": "https://drive.google.com",
       "isFree": true
-    },
-    {
-      "id": "hnd-stats-1",
-      "subjectId": "stats",
-      "title": "ملزمة قوانين الإحصاء ومسائل محلولة",
-      "size": "6.1 MB",
-      "url": "https://drive.google.com",
-      "isFree": false
     },
     {
       "id": "hnd-pf-1",
@@ -239,8 +218,11 @@
   ],
   "codes": [
     { "code": "AFDAL-ALL-2026", "scope": "ALL", "label": "باقة الترم الكاملة (كل المواد)", "used": false },
-    { "code": "AFDAL-GOV-2026", "scope": "gov-acc", "label": "المحاسبة الحكومية", "used": false },
     { "code": "AFDAL-STA-2026", "scope": "stats", "label": "الإحصاء", "used": false },
+    { "code": "AFDAL-FA-2026", "scope": "financial-analysis", "label": "التحليل المالي", "used": false },
+    { "code": "AFDAL-TAX-2026", "scope": "tax-acc", "label": "المحاسبة الضريبية", "used": false },
+    { "code": "AFDAL-FACC-2026", "scope": "fin-acc-1", "label": "المحاسبة المالية", "used": false },
+    { "code": "AFDAL-GOV-2026", "scope": "gov-acc", "label": "المحاسبة الحكومية", "used": false },
     { "code": "AFDAL-INS-2026", "scope": "social-ins", "label": "التأمينات الاجتماعية", "used": false },
     { "code": "AFDAL-FIN-2026", "scope": "public-fin", "label": "المالية العامة", "used": false },
     { "code": "AFDAL-ENT-2026", "scope": "entrepreneurship", "label": "ريادة الأعمال", "used": false }
@@ -248,10 +230,10 @@
   "comments": [
     {
       "id": "cmt-1",
-      "lessonId": "les-gov-1",
+      "lessonId": "les-stats-real-1",
       "author": "فريق الأفضل أكاديمي",
       "isStaff": true,
-      "text": "أهلاً بكم يا شباب! لو عندك أي سؤال في المحاضرة اكتبه هنا وهيرد عليك المساعد أو الدكتور.",
+      "text": "أهلاً بكم يا شباب! لو عندك أي سؤال في المحاضرة اكتبه هنا وهيرد عليك المساعد أو د. بسمة.",
       "createdAt": "2026-12-30T10:00:00Z"
     }
   ]

@@ -6,7 +6,7 @@
 (() => {
   "use strict";
 
-  const DB_KEY = "al_afdal_lms_db_v1";
+  const DB_KEY = "al_afdal_lms_db_v2";
   const USERS_KEY = "al_afdal_lms_users_v1";
   const SESSION_KEY = "al_afdal_lms_session_v1";
   const ATTEMPTS_KEY = "al_afdal_lms_attempts_v1";
@@ -56,7 +56,7 @@
   async function loadDb() {
     const cached = readJson(DB_KEY, null);
     if (cached && Array.isArray(cached.subjects)) return cached;
-    const res = await fetch("./data/seed.json", { cache: "no-store" });
+    const res = await fetch("./data/seed.json?v=2", { cache: "no-store" });
     const seed = await res.json();
     writeJson(DB_KEY, seed);
     return seed;
@@ -67,7 +67,7 @@
   }
 
   async function resetDbToSeed() {
-    const res = await fetch("./data/seed.json", { cache: "no-store" });
+    const res = await fetch("./data/seed.json?v=2", { cache: "no-store" });
     const seed = await res.json();
     writeJson(DB_KEY, seed);
     return seed;
