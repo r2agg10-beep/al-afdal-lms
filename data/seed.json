@@ -92,11 +92,11 @@
     {
       "id": "les-fa-real-1",
       "subjectId": "financial-analysis",
-      "title": "تحليل مالي — قسم محاسبة الترم السادس (تجريبية مجانية)",
+      "title": "تحليل مالي — قسم محاسبة الترم السادس",
       "doctor": "د. بسمة سمير",
       "youtubeId": "i-X7XycdEDE",
       "duration": "يوتيوب",
-      "isFree": true,
+      "isFree": false,
       "order": 1
     },
     {
